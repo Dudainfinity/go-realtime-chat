@@ -1,0 +1,7 @@
+# Binários
+/go-realtime-chat
+*.exe
+/tmp/
+
+# Cobertura de testes
+*.out
